@@ -1,6 +1,6 @@
 # Qed-Mathelabor — Begleitseiten
 
-Dieses Repository enthält **nur die beiden öffentlichen Seiten** zur iPad-App
+Dieses Repository enthält **nur die beiden öffentlichen Seiten** zur App (iPad und iPhone)
 Qed-Mathelabor. Der Quelltext der App liegt in einem eigenen, **privaten**
 Repository und ist hier nicht enthalten.
 
